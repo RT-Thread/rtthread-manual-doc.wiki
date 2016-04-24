@@ -1,3 +1,4 @@
-# for v2.2.0 branch
+## v2.2.0 branch
+* Better POSIX support.
 
-* Better POSIX support. 
+## v3.0.0 branch
